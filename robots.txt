@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://kms99.github.io/sitemap.xml
+Sitemap: https://kms2949.github.io/sitemap.xml
