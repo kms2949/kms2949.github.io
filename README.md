@@ -1,22 +1,40 @@
-# kms2949 Portfolio
+# kms2949 Developer Portfolio
 
-`https://kms2949.github.io/`에 배포하기 위한 정적 개발자 포트폴리오입니다.
+GitHub Pages 루트 사이트 `https://kms2949.github.io/`에 배포하기 위한 정적 개발자 포트폴리오입니다.
 
-## 수정할 곳
+## 파일 구성
 
-- `data.js`: 사용자명, 소개 문구, 연락처, 프로젝트 데이터
-- `index.html`: 페이지 구조와 SEO 기본 태그
-- `styles.css`: 색상, 여백, 반응형 레이아웃
-- `script.js`: 테마 전환, 모바일 메뉴, 프로젝트 필터, 히어로 캔버스
+- `index.html`: 페이지 구조, SEO 메타 태그, 주요 섹션
+- `data.js`: 이름, 소개, 프로젝트, 기술 스택, 연락처 데이터
+- `styles.css`: 반응형 레이아웃, 라이트/다크 테마
+- `script.js`: 데이터 렌더링, 프로젝트 필터, 모바일 메뉴, 테마 전환
 - `robots.txt`: 검색 엔진 크롤링 규칙
-- `sitemap.xml`: GitHub Pages 사이트맵
+- `sitemap.xml`: 사이트맵
+
+## 내용 수정
+
+대부분의 프로필 내용은 `data.js`에서 수정하면 됩니다.
+
+- `name`, `headline`, `intro`: 첫 화면 문구
+- `email`: 이메일을 넣으면 연락 버튼이 `mailto:` 링크로 바뀝니다.
+- `projects`: 프로젝트 카드 목록
+- `skills`: 기술 스택 목록
+
+## 로컬 확인
+
+브라우저에서 `index.html`을 열면 바로 확인할 수 있습니다. 별도 빌드 과정은 없습니다.
 
 ## GitHub Pages 배포
 
-1. GitHub에서 `kms2949.github.io` 저장소를 만듭니다.
-2. 이 폴더를 해당 원격 저장소에 연결합니다.
-3. `main` 브랜치로 push합니다.
-4. 저장소 `Settings` → `Pages`에서 `Deploy from a branch`를 선택합니다.
-5. `Branch`를 `main`, 폴더를 `/root`로 선택한 뒤 저장합니다.
+사용자 페이지로 배포하려면 저장소 이름을 `kms2949.github.io`로 만드는 방식이 가장 간단합니다.
 
-배포 후 주소는 `https://kms2949.github.io/`입니다.
+```bash
+git init
+git add .
+git commit -m "Create portfolio site"
+git branch -M main
+git remote add origin https://github.com/kms2949/kms2949.github.io.git
+git push -u origin main
+```
+
+배포 후 접속 URL은 `https://kms2949.github.io/`입니다.
